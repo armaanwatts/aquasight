@@ -109,6 +109,8 @@ The original `AquaSight-2-Stage2-QA-v0.3.zip` is retained as the earlier archive
 
 ## Vercel-hosted demonstration
 
+**Live app:** https://aquasight-dusky.vercel.app — non-commercial demonstration; not an emergency service. Production remote browser checks and current weather for all ten configured places passed at capture time.
+
 The app now includes a Vercel FastAPI entrypoint and deployment configuration, pinned runtime dependencies, security headers/body limits, health checks, serverless-compatible fictional demo sessions, and `/about` with the presentation's team identity and honest roadmap. The historical chart follows the selected year. Narration dependencies are optional: install `requirements-media.txt` only for media work.
 
 See [Vercel setup and limitations](docs/VERCEL_DEPLOYMENT.md) and [hosting verification](docs/HOSTING_QA.md). A hosted fictional exercise uses a signed, readable browser cookie for up to 12 hours; enter fictional information only. It is not a durable operational database. Local SQLite behavior remains available. Provider caches/CDN do not guarantee global quotas at arbitrary scale. Emergency deployment remains **NO-GO**.

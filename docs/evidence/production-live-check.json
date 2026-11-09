@@ -1,0 +1,406 @@
+{
+  "checked_at": "2026-11-09T17:29:44.662315+00:00",
+  "base": "https://aquasight-dusky.vercel.app",
+  "results": [
+    {
+      "place": "Powai",
+      "status": "current",
+      "source": "Model-based weather data (Open-Meteo). Not an official IMD observation.",
+      "fetched_at": "2026-11-09T17:29:08.288233+00:00",
+      "totals": {
+        "last_3h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-09T13:30:00+00:00",
+          "valid_until": "2026-11-09T16:30:00+00:00",
+          "kind": "model_past_estimate"
+        },
+        "last_24h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-08T16:30:00+00:00",
+          "valid_until": "2026-11-09T16:30:00+00:00",
+          "kind": "model_past_estimate"
+        },
+        "next_6h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-09T16:30:00+00:00",
+          "valid_until": "2026-11-09T22:30:00+00:00",
+          "kind": "model_weather_forecast"
+        },
+        "next_24h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-09T16:30:00+00:00",
+          "valid_until": "2026-11-10T16:30:00+00:00",
+          "kind": "model_weather_forecast"
+        }
+      },
+      "reason": null,
+      "demo_records_included": false,
+      "research_predictions_included": false,
+      "official_alert_feed_connected": false
+    },
+    {
+      "place": "Kurla",
+      "status": "current",
+      "source": "Model-based weather data (Open-Meteo). Not an official IMD observation.",
+      "fetched_at": "2026-11-09T17:29:41.160240+00:00",
+      "totals": {
+        "last_3h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-09T13:30:00+00:00",
+          "valid_until": "2026-11-09T16:30:00+00:00",
+          "kind": "model_past_estimate"
+        },
+        "last_24h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-08T16:30:00+00:00",
+          "valid_until": "2026-11-09T16:30:00+00:00",
+          "kind": "model_past_estimate"
+        },
+        "next_6h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-09T16:30:00+00:00",
+          "valid_until": "2026-11-09T22:30:00+00:00",
+          "kind": "model_weather_forecast"
+        },
+        "next_24h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-09T16:30:00+00:00",
+          "valid_until": "2026-11-10T16:30:00+00:00",
+          "kind": "model_weather_forecast"
+        }
+      },
+      "reason": null,
+      "demo_records_included": false,
+      "research_predictions_included": false,
+      "official_alert_feed_connected": false
+    },
+    {
+      "place": "Andheri",
+      "status": "current",
+      "source": "Model-based weather data (Open-Meteo). Not an official IMD observation.",
+      "fetched_at": "2026-11-09T17:29:41.526685+00:00",
+      "totals": {
+        "last_3h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-09T13:30:00+00:00",
+          "valid_until": "2026-11-09T16:30:00+00:00",
+          "kind": "model_past_estimate"
+        },
+        "last_24h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-08T16:30:00+00:00",
+          "valid_until": "2026-11-09T16:30:00+00:00",
+          "kind": "model_past_estimate"
+        },
+        "next_6h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-09T16:30:00+00:00",
+          "valid_until": "2026-11-09T22:30:00+00:00",
+          "kind": "model_weather_forecast"
+        },
+        "next_24h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-09T16:30:00+00:00",
+          "valid_until": "2026-11-10T16:30:00+00:00",
+          "kind": "model_weather_forecast"
+        }
+      },
+      "reason": null,
+      "demo_records_included": false,
+      "research_predictions_included": false,
+      "official_alert_feed_connected": false
+    },
+    {
+      "place": "Bandra",
+      "status": "current",
+      "source": "Model-based weather data (Open-Meteo). Not an official IMD observation.",
+      "fetched_at": "2026-11-09T17:29:42.223747+00:00",
+      "totals": {
+        "last_3h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-09T13:30:00+00:00",
+          "valid_until": "2026-11-09T16:30:00+00:00",
+          "kind": "model_past_estimate"
+        },
+        "last_24h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-08T16:30:00+00:00",
+          "valid_until": "2026-11-09T16:30:00+00:00",
+          "kind": "model_past_estimate"
+        },
+        "next_6h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-09T16:30:00+00:00",
+          "valid_until": "2026-11-09T22:30:00+00:00",
+          "kind": "model_weather_forecast"
+        },
+        "next_24h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-09T16:30:00+00:00",
+          "valid_until": "2026-11-10T16:30:00+00:00",
+          "kind": "model_weather_forecast"
+        }
+      },
+      "reason": null,
+      "demo_records_included": false,
+      "research_predictions_included": false,
+      "official_alert_feed_connected": false
+    },
+    {
+      "place": "Dadar",
+      "status": "current",
+      "source": "Model-based weather data (Open-Meteo). Not an official IMD observation.",
+      "fetched_at": "2026-11-09T17:29:42.590549+00:00",
+      "totals": {
+        "last_3h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-09T13:30:00+00:00",
+          "valid_until": "2026-11-09T16:30:00+00:00",
+          "kind": "model_past_estimate"
+        },
+        "last_24h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-08T16:30:00+00:00",
+          "valid_until": "2026-11-09T16:30:00+00:00",
+          "kind": "model_past_estimate"
+        },
+        "next_6h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-09T16:30:00+00:00",
+          "valid_until": "2026-11-09T22:30:00+00:00",
+          "kind": "model_weather_forecast"
+        },
+        "next_24h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-09T16:30:00+00:00",
+          "valid_until": "2026-11-10T16:30:00+00:00",
+          "kind": "model_weather_forecast"
+        }
+      },
+      "reason": null,
+      "demo_records_included": false,
+      "research_predictions_included": false,
+      "official_alert_feed_connected": false
+    },
+    {
+      "place": "Colaba",
+      "status": "current",
+      "source": "Model-based weather data (Open-Meteo). Not an official IMD observation.",
+      "fetched_at": "2026-11-09T17:29:43.296229+00:00",
+      "totals": {
+        "last_3h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-09T13:30:00+00:00",
+          "valid_until": "2026-11-09T16:30:00+00:00",
+          "kind": "model_past_estimate"
+        },
+        "last_24h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-08T16:30:00+00:00",
+          "valid_until": "2026-11-09T16:30:00+00:00",
+          "kind": "model_past_estimate"
+        },
+        "next_6h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-09T16:30:00+00:00",
+          "valid_until": "2026-11-09T22:30:00+00:00",
+          "kind": "model_weather_forecast"
+        },
+        "next_24h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-09T16:30:00+00:00",
+          "valid_until": "2026-11-10T16:30:00+00:00",
+          "kind": "model_weather_forecast"
+        }
+      },
+      "reason": null,
+      "demo_records_included": false,
+      "research_predictions_included": false,
+      "official_alert_feed_connected": false
+    },
+    {
+      "place": "Borivali",
+      "status": "current",
+      "source": "Model-based weather data (Open-Meteo). Not an official IMD observation.",
+      "fetched_at": "2026-11-09T17:29:43.649413+00:00",
+      "totals": {
+        "last_3h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-09T13:30:00+00:00",
+          "valid_until": "2026-11-09T16:30:00+00:00",
+          "kind": "model_past_estimate"
+        },
+        "last_24h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-08T16:30:00+00:00",
+          "valid_until": "2026-11-09T16:30:00+00:00",
+          "kind": "model_past_estimate"
+        },
+        "next_6h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-09T16:30:00+00:00",
+          "valid_until": "2026-11-09T22:30:00+00:00",
+          "kind": "model_weather_forecast"
+        },
+        "next_24h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-09T16:30:00+00:00",
+          "valid_until": "2026-11-10T16:30:00+00:00",
+          "kind": "model_weather_forecast"
+        }
+      },
+      "reason": null,
+      "demo_records_included": false,
+      "research_predictions_included": false,
+      "official_alert_feed_connected": false
+    },
+    {
+      "place": "Ghatkopar",
+      "status": "current",
+      "source": "Model-based weather data (Open-Meteo). Not an official IMD observation.",
+      "fetched_at": "2026-11-09T17:29:44.356921+00:00",
+      "totals": {
+        "last_3h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-09T13:30:00+00:00",
+          "valid_until": "2026-11-09T16:30:00+00:00",
+          "kind": "model_past_estimate"
+        },
+        "last_24h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-08T16:30:00+00:00",
+          "valid_until": "2026-11-09T16:30:00+00:00",
+          "kind": "model_past_estimate"
+        },
+        "next_6h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-09T16:30:00+00:00",
+          "valid_until": "2026-11-09T22:30:00+00:00",
+          "kind": "model_weather_forecast"
+        },
+        "next_24h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-09T16:30:00+00:00",
+          "valid_until": "2026-11-10T16:30:00+00:00",
+          "kind": "model_weather_forecast"
+        }
+      },
+      "reason": null,
+      "demo_records_included": false,
+      "research_predictions_included": false,
+      "official_alert_feed_connected": false
+    },
+    {
+      "place": "Thane",
+      "status": "current",
+      "source": "Model-based weather data (Open-Meteo). Not an official IMD observation.",
+      "fetched_at": "2026-11-09T17:29:44.725156+00:00",
+      "totals": {
+        "last_3h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-09T13:30:00+00:00",
+          "valid_until": "2026-11-09T16:30:00+00:00",
+          "kind": "model_past_estimate"
+        },
+        "last_24h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-08T16:30:00+00:00",
+          "valid_until": "2026-11-09T16:30:00+00:00",
+          "kind": "model_past_estimate"
+        },
+        "next_6h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-09T16:30:00+00:00",
+          "valid_until": "2026-11-09T22:30:00+00:00",
+          "kind": "model_weather_forecast"
+        },
+        "next_24h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-09T16:30:00+00:00",
+          "valid_until": "2026-11-10T16:30:00+00:00",
+          "kind": "model_weather_forecast"
+        }
+      },
+      "reason": null,
+      "demo_records_included": false,
+      "research_predictions_included": false,
+      "official_alert_feed_connected": false
+    },
+    {
+      "place": "Navi Mumbai (Vashi)",
+      "status": "current",
+      "source": "Model-based weather data (Open-Meteo). Not an official IMD observation.",
+      "fetched_at": "2026-11-09T17:29:45.423061+00:00",
+      "totals": {
+        "last_3h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-09T13:30:00+00:00",
+          "valid_until": "2026-11-09T16:30:00+00:00",
+          "kind": "model_past_estimate"
+        },
+        "last_24h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-08T16:30:00+00:00",
+          "valid_until": "2026-11-09T16:30:00+00:00",
+          "kind": "model_past_estimate"
+        },
+        "next_6h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-09T16:30:00+00:00",
+          "valid_until": "2026-11-09T22:30:00+00:00",
+          "kind": "model_weather_forecast"
+        },
+        "next_24h": {
+          "value": 0.0,
+          "unit": "mm",
+          "valid_from": "2026-11-09T16:30:00+00:00",
+          "valid_until": "2026-11-10T16:30:00+00:00",
+          "kind": "model_weather_forecast"
+        }
+      },
+      "reason": null,
+      "demo_records_included": false,
+      "research_predictions_included": false,
+      "official_alert_feed_connected": false
+    }
+  ]
+}

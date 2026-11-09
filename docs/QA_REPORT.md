@@ -86,4 +86,4 @@ See [FINAL_RELEASE_DECISION.md](FINAL_RELEASE_DECISION.md): **GO for controlled 
 
 ## Vercel hosting extension
 
-See [HOSTING_QA.md](HOSTING_QA.md) for the current 60-test hosting regression result, real HTTPS browser evidence, explicit all-place Open-Meteo check, dependency audit and temporary Vercel deployment status. Remote acceptance is blocked by a Vercel platform 403; permanent deployment requires account login/claim. This does not override the earlier research or emergency-deployment decisions.
+See [HOSTING_QA.md](HOSTING_QA.md) for the current 60-test hosting regression result, real HTTPS browser evidence, explicit all-place Open-Meteo check, dependency audit and temporary Vercel deployment status. Account-owned production deployment is live at https://aquasight-dusky.vercel.app; public remote browser checks and all ten weather points passed. The earlier anonymous preview’s platform 403 was superseded by the authenticated production deployment. This does not override the earlier research or emergency-deployment decisions.

@@ -1,6 +1,6 @@
 # Hosting extension QA — 9 November 2026
 
-**Controlled, non-commercial demonstration only. Not a real emergency service.** A permanent, account-owned Vercel production deployment is not complete: Vercel CLI reports no authenticated account. The user login request is pending.
+**Controlled, non-commercial demonstration only. Not a real emergency service.** **Account-owned production deployment completed:** https://aquasight-dusky.vercel.app. Public remote readiness, Citizen Home, all ten weather points and the hosted browser lifecycle passed after account sign-in.
 
 ## Verified
 
@@ -11,15 +11,17 @@
 - `pip-audit -r requirements.txt`: **no known vulnerabilities found** in the resolved runtime dependency set. See `evidence/hosting-dependency-audit.json`. This is a package advisory check, not an independent security review.
 - Vercel CLI 65.12.1 produced a Python 3.12 FastAPI function bundle and reported the temporary deployment **READY**. The old system CLI and uv were insufficient; a current isolated uv was used. No `.env`, narration credentials, private claim link or runtime data was uploaded.
 
-## Temporary deployment and blocked verification
+## Production deployment and remote acceptance
 
-Temporary preview: <https://instant-summit-h8ha5em.tmp.now>
+Public application: **https://aquasight-dusky.vercel.app**
 
-Vercel reports expiry **9 November 2026, 11:44 pm IST**. This is not a permanent application URL or claimed account project. The private ownership claim URL is retained only in the ignored local `runtime/VERCEL_CLAIM.md`; it is excluded from source control, release packaging and uploads.
+Vercel project: `ppotdars-projects/aquasight`. Deployment: `dpl_8nT6T6WMGNEFSXU6RJrjkDzDU6wt`; CLI reported READY and assigned the stable production alias. The session signing key is stored as a Vercel Secret for Production and Preview; no key was committed or placed in the upload directory. IMD/BMC gates remain disabled.
 
-Requests to the deployment from this machine received HTTP **403** with **`X-Vercel-Mitigated: deny`** before application responses. The remote browser check therefore could not initialize the app. No authentication or firewall bypass was attempted. **Remote usability, live rainfall and remote sandbox lifecycle remain unverified.** The local HTTPS/browser and provider integration results must not be substituted for remote acceptance.
+Public requests, without a protection bypass, returned HTTP 200 for `/health/ready`, `/citizen`, `/assets/app.js` and the public rainfall endpoint. Readiness returned `ready: true`. All **ten configured places returned current Open-Meteo model weather** in the production sweep. This proves availability at capture time only. See `evidence/production-live-check.json` for original fetched-at values and totals, and `production-citizen-1440.png` / `production-citizen-390.png` for actual production screenshots.
 
-Finish by signing into the intended Vercel account, claiming/importing the project and confirming the account's protection/firewall settings. Follow `VERCEL_DEPLOYMENT.md` to set a stable environment secret and deploy the production project. Then rerun `tests/hosting_browser.cjs` against the permanent URL and update this report with actual results. Keep the gates and the Unavailable state; do not inject example readings to pass acceptance.
+The full `tests/hosting_browser.cjs` check passed against the production URL: team/roadmap page, 2021 assessment/chart alignment, report → verify → dispatch → field updates → resolved → audit → reset, current weather, offline value suppression, no page errors, and mobile layout. `evidence/hosting-browser-check.json` now records the production host. The earlier local HTTPS run also passed; it is not substituted for this remote run.
+
+The earlier anonymous temporary URL received a platform 403. After the user completed account sign-in, the ordinary production alias worked publicly; no firewall or authentication bypass was used. The temporary URL is superseded. Hosting was deployed through the CLI; automatic Git-triggered deployments are not configured. Redeploy reviewed code through the linked Vercel project.
 
 ## Presentation reconciliation and remaining work
 

@@ -19,6 +19,10 @@ The state cookie is **readable, not encrypted**, and contains fictional descript
 
 Limits: 12 hours, 12 incidents, 12 draft warnings, latest 50 history entries, 64 KiB decoded state and a 3,500-character signed token. A full exercise rejects the mutation with 413 and retains the last accepted browser state; reset the demo to continue. Clearing cookies, expiration or changing the signing key discards the exercise. Concurrent browser tabs use last-write-wins; replay and rollback of a previously valid exercise are possible. This is intentional demo functionality, not production authentication, durable audit or real multi-user operations. Local hosting preserves the original per-session SQLite behavior.
 
+## Current deployment
+
+**Live:** https://aquasight-dusky.vercel.app. Project: `ppotdars-projects/aquasight`. Production and Preview have the stable Vercel signing secret and hosted-demo setting. Remote browser acceptance and all ten model weather locations passed. Deployed via CLI; automatic Git deployments are not configured.
+
 ## Permanent deployment
 
 Use a current Vercel CLI (FastAPI requires at least 48.1.8) and a current `uv` (the tested CLI requires 0.9.25+). The system's older CLI/uv were not sufficient. Node 22 and Python 3.12 were used in the hosting checks.
