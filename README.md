@@ -114,3 +114,7 @@ The original `AquaSight-2-Stage2-QA-v0.3.zip` is retained as the earlier archive
 The app now includes a Vercel FastAPI entrypoint and deployment configuration, pinned runtime dependencies, security headers/body limits, health checks, serverless-compatible fictional demo sessions, and `/about` with the presentation's team identity and honest roadmap. The historical chart follows the selected year. Narration dependencies are optional: install `requirements-media.txt` only for media work.
 
 See [Vercel setup and limitations](docs/VERCEL_DEPLOYMENT.md) and [hosting verification](docs/HOSTING_QA.md). A hosted fictional exercise uses a signed, readable browser cookie for up to 12 hours; enter fictional information only. It is not a durable operational database. Local SQLite behavior remains available. Provider caches/CDN do not guarantee global quotas at arbitrary scale. Emergency deployment remains **NO-GO**.
+
+## Final video description and local environment
+
+[VIDEO_DESCRIPTION.md](VIDEO_DESCRIPTION.md) contains the final publishing text. Local `python run.py` loads the ignored `.env` with shell environment variables taking precedence. `.env.example` contains empty placeholders only. The configured local settings enable Open-Meteo, disable forced outages and unauthorized official feeds, and use local SQLite. Vercel continues to use its own environment and secret settings; do not upload the local `.env`.

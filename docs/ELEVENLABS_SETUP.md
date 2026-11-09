@@ -14,7 +14,7 @@ The CLI created the project key, confirmed `.env` is gitignored, verified SDK de
 ## Project code
 
 - `backend/narration.py`: official Python ElevenLabs SDK, `python-dotenv` environment loading, reusable speech synthesis. This module has no public API route and is not imported by Citizen Home or the fictional sandbox.
-- `requirements-media.txt`: declares the optional SDK, dotenv and Pillow. The web runtime requirements contain no speech SDK; ffmpeg remains an external media-production tool.
+- `requirements-media.txt`: declares the optional SDK and Pillow; runtime requirements provide dotenv for local launcher configuration. The web runtime requirements contain no speech SDK; ffmpeg remains an external media-production tool.
 - `scripts/generate_jury_audio.py`: generates the authorized narration and optionally uses Scribe transcription to check wording.
 - `scripts/finish_jury_audio.py`: short pronunciation/architecture corrections and per-chapter timing, with no more than ±8% audio speed change and natural pauses between chapters.
 - `scripts/add_jury_voiceover.py`: normalizes audio toward −16 LUFS, overlays an AI-generated narration/ElevenLabs credit, and muxes H.264/AAC into the existing video, retaining the 86-second duration.
