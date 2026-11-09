@@ -1,0 +1,4 @@
+# Markdown uses intentional two-space hard line breaks.
+*.md whitespace=-blank-at-eol
+# Preserve the bundled historical boundary artifact byte-for-byte for provenance.
+legacy/data/bmc_wards.geojson whitespace=-blank-at-eol

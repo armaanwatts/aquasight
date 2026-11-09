@@ -1,0 +1,49 @@
+{
+  "model_version": "2.0.0-real",
+  "target": "IMD-listed Mumbai-only flood event STARTS on calendar day D, issued with rain through D-1 (no forecast)",
+  "data_origin": "real_observed + real_derived",
+  "split": {
+    "train": [
+      1969,
+      2009
+    ],
+    "val": [
+      2010,
+      2016
+    ],
+    "test": [
+      2017,
+      2023
+    ]
+  },
+  "thresholds": {
+    "Moderate": 0.05738371200158239,
+    "High": 0.08693851602392873,
+    "Critical": 0.11622263175940145
+  },
+  "probability_display_cap": 0.5,
+  "selected": "logistic",
+  "source_hashes": {
+    "data/real/imd_daily_rainfall.csv": "b184d109c7731413b990f61fa1891ea3dc3fe3b989a9aa2f1d06d1d6ea8730aa",
+    "data/real/imd_flood_events_mumbai.csv": "37f7879018e1784fbb89ad0f597dc4a9bcb2de2fec768851aa0a0e6e359cdfa4",
+    "data/real/era5_hourly_monsoon_2020_2024.csv": "3fa15323a208d9d9e6cdfa053c079ebe3df6151abe1efec81a078adc2b3394aa",
+    "data/real/era5_daily_2010_2024.csv": "3e3d61324503bb0070cfc87703805863b9419344387d21d7e554a4ecf91a5a9e",
+    "data/real/bmc_wards.geojson": "f8472efd6bfd6c845a9d8c540c675ea41c173c03de61e8475353cd0dc8242f10"
+  },
+  "kind": "logistic",
+  "features": [
+    "rain_0",
+    "rain_1",
+    "rain_2",
+    "sum3",
+    "sum7",
+    "sum14",
+    "sum30",
+    "cell_max_0",
+    "doy"
+  ],
+  "sha256": {
+    "model.json": "de4ebb5db09056be4557293f4d67169afbbd98a1e0151d9f04b2e4a8d186b31e",
+    "calibration.json": "ec07e62149620e6d1113c67ef95249b8b4d7c3e8ea68d2aada05b0da821a6b03"
+  }
+}

@@ -1,0 +1,3 @@
+-r requirements.txt
+# Optional text-label rendering for the standalone narrated video.
+Pillow>=10,<13

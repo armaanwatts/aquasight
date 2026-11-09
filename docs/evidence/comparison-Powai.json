@@ -1,0 +1,529 @@
+{
+  "checked_at": "2026-11-09T12:18:05.123Z",
+  "app": {
+    "provider": "Open-Meteo",
+    "product": "hourly_precipitation",
+    "source_name": "Model-based weather data (Open-Meteo). Not an official IMD observation.",
+    "type": "model_based_weather",
+    "measurement_type": "precipitation",
+    "place_id": "Powai",
+    "observed_or_issued_at": "2026-11-09T12:13:28.934002+00:00",
+    "timestamp_meaning": "retrieval time; model issue time not supplied",
+    "model_issue_time": null,
+    "reference_time": "2026-11-09T11:30:00+00:00",
+    "fetched_at": "2026-11-09T12:13:28.934002+00:00",
+    "requested_point": {
+      "latitude": 19.1176,
+      "longitude": 72.906
+    },
+    "grid_point": {
+      "latitude": 19.156414,
+      "longitude": 72.9249
+    },
+    "totals": {
+      "last_3h": {
+        "value": 0,
+        "unit": "mm",
+        "valid_from": "2026-11-09T08:30:00+00:00",
+        "valid_until": "2026-11-09T11:30:00+00:00",
+        "kind": "model_past_estimate"
+      },
+      "last_24h": {
+        "value": 0,
+        "unit": "mm",
+        "valid_from": "2026-11-08T11:30:00+00:00",
+        "valid_until": "2026-11-09T11:30:00+00:00",
+        "kind": "model_past_estimate"
+      },
+      "next_6h": {
+        "value": 0,
+        "unit": "mm",
+        "valid_from": "2026-11-09T11:30:00+00:00",
+        "valid_until": "2026-11-09T17:30:00+00:00",
+        "kind": "model_weather_forecast"
+      },
+      "next_24h": {
+        "value": 0,
+        "unit": "mm",
+        "valid_from": "2026-11-09T11:30:00+00:00",
+        "valid_until": "2026-11-10T11:30:00+00:00",
+        "kind": "model_weather_forecast"
+      }
+    },
+    "hourly": [
+      {
+        "valid_from": "2026-11-08T11:30:00+00:00",
+        "valid_until": "2026-11-08T12:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_past_estimate"
+      },
+      {
+        "valid_from": "2026-11-08T12:30:00+00:00",
+        "valid_until": "2026-11-08T13:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_past_estimate"
+      },
+      {
+        "valid_from": "2026-11-08T13:30:00+00:00",
+        "valid_until": "2026-11-08T14:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_past_estimate"
+      },
+      {
+        "valid_from": "2026-11-08T14:30:00+00:00",
+        "valid_until": "2026-11-08T15:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_past_estimate"
+      },
+      {
+        "valid_from": "2026-11-08T15:30:00+00:00",
+        "valid_until": "2026-11-08T16:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_past_estimate"
+      },
+      {
+        "valid_from": "2026-11-08T16:30:00+00:00",
+        "valid_until": "2026-11-08T17:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_past_estimate"
+      },
+      {
+        "valid_from": "2026-11-08T17:30:00+00:00",
+        "valid_until": "2026-11-08T18:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_past_estimate"
+      },
+      {
+        "valid_from": "2026-11-08T18:30:00+00:00",
+        "valid_until": "2026-11-08T19:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_past_estimate"
+      },
+      {
+        "valid_from": "2026-11-08T19:30:00+00:00",
+        "valid_until": "2026-11-08T20:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_past_estimate"
+      },
+      {
+        "valid_from": "2026-11-08T20:30:00+00:00",
+        "valid_until": "2026-11-08T21:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_past_estimate"
+      },
+      {
+        "valid_from": "2026-11-08T21:30:00+00:00",
+        "valid_until": "2026-11-08T22:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_past_estimate"
+      },
+      {
+        "valid_from": "2026-11-08T22:30:00+00:00",
+        "valid_until": "2026-11-08T23:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_past_estimate"
+      },
+      {
+        "valid_from": "2026-11-08T23:30:00+00:00",
+        "valid_until": "2026-11-09T00:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_past_estimate"
+      },
+      {
+        "valid_from": "2026-11-09T00:30:00+00:00",
+        "valid_until": "2026-11-09T01:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_past_estimate"
+      },
+      {
+        "valid_from": "2026-11-09T01:30:00+00:00",
+        "valid_until": "2026-11-09T02:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_past_estimate"
+      },
+      {
+        "valid_from": "2026-11-09T02:30:00+00:00",
+        "valid_until": "2026-11-09T03:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_past_estimate"
+      },
+      {
+        "valid_from": "2026-11-09T03:30:00+00:00",
+        "valid_until": "2026-11-09T04:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_past_estimate"
+      },
+      {
+        "valid_from": "2026-11-09T04:30:00+00:00",
+        "valid_until": "2026-11-09T05:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_past_estimate"
+      },
+      {
+        "valid_from": "2026-11-09T05:30:00+00:00",
+        "valid_until": "2026-11-09T06:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_past_estimate"
+      },
+      {
+        "valid_from": "2026-11-09T06:30:00+00:00",
+        "valid_until": "2026-11-09T07:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_past_estimate"
+      },
+      {
+        "valid_from": "2026-11-09T07:30:00+00:00",
+        "valid_until": "2026-11-09T08:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_past_estimate"
+      },
+      {
+        "valid_from": "2026-11-09T08:30:00+00:00",
+        "valid_until": "2026-11-09T09:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_past_estimate"
+      },
+      {
+        "valid_from": "2026-11-09T09:30:00+00:00",
+        "valid_until": "2026-11-09T10:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_past_estimate"
+      },
+      {
+        "valid_from": "2026-11-09T10:30:00+00:00",
+        "valid_until": "2026-11-09T11:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_past_estimate"
+      },
+      {
+        "valid_from": "2026-11-09T11:30:00+00:00",
+        "valid_until": "2026-11-09T12:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_weather_forecast"
+      },
+      {
+        "valid_from": "2026-11-09T12:30:00+00:00",
+        "valid_until": "2026-11-09T13:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_weather_forecast"
+      },
+      {
+        "valid_from": "2026-11-09T13:30:00+00:00",
+        "valid_until": "2026-11-09T14:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_weather_forecast"
+      },
+      {
+        "valid_from": "2026-11-09T14:30:00+00:00",
+        "valid_until": "2026-11-09T15:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_weather_forecast"
+      },
+      {
+        "valid_from": "2026-11-09T15:30:00+00:00",
+        "valid_until": "2026-11-09T16:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_weather_forecast"
+      },
+      {
+        "valid_from": "2026-11-09T16:30:00+00:00",
+        "valid_until": "2026-11-09T17:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_weather_forecast"
+      },
+      {
+        "valid_from": "2026-11-09T17:30:00+00:00",
+        "valid_until": "2026-11-09T18:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_weather_forecast"
+      },
+      {
+        "valid_from": "2026-11-09T18:30:00+00:00",
+        "valid_until": "2026-11-09T19:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_weather_forecast"
+      },
+      {
+        "valid_from": "2026-11-09T19:30:00+00:00",
+        "valid_until": "2026-11-09T20:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_weather_forecast"
+      },
+      {
+        "valid_from": "2026-11-09T20:30:00+00:00",
+        "valid_until": "2026-11-09T21:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_weather_forecast"
+      },
+      {
+        "valid_from": "2026-11-09T21:30:00+00:00",
+        "valid_until": "2026-11-09T22:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_weather_forecast"
+      },
+      {
+        "valid_from": "2026-11-09T22:30:00+00:00",
+        "valid_until": "2026-11-09T23:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_weather_forecast"
+      },
+      {
+        "valid_from": "2026-11-09T23:30:00+00:00",
+        "valid_until": "2026-11-10T00:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_weather_forecast"
+      },
+      {
+        "valid_from": "2026-11-10T00:30:00+00:00",
+        "valid_until": "2026-11-10T01:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_weather_forecast"
+      },
+      {
+        "valid_from": "2026-11-10T01:30:00+00:00",
+        "valid_until": "2026-11-10T02:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_weather_forecast"
+      },
+      {
+        "valid_from": "2026-11-10T02:30:00+00:00",
+        "valid_until": "2026-11-10T03:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_weather_forecast"
+      },
+      {
+        "valid_from": "2026-11-10T03:30:00+00:00",
+        "valid_until": "2026-11-10T04:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_weather_forecast"
+      },
+      {
+        "valid_from": "2026-11-10T04:30:00+00:00",
+        "valid_until": "2026-11-10T05:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_weather_forecast"
+      },
+      {
+        "valid_from": "2026-11-10T05:30:00+00:00",
+        "valid_until": "2026-11-10T06:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_weather_forecast"
+      },
+      {
+        "valid_from": "2026-11-10T06:30:00+00:00",
+        "valid_until": "2026-11-10T07:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_weather_forecast"
+      },
+      {
+        "valid_from": "2026-11-10T07:30:00+00:00",
+        "valid_until": "2026-11-10T08:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_weather_forecast"
+      },
+      {
+        "valid_from": "2026-11-10T08:30:00+00:00",
+        "valid_until": "2026-11-10T09:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_weather_forecast"
+      },
+      {
+        "valid_from": "2026-11-10T09:30:00+00:00",
+        "valid_until": "2026-11-10T10:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_weather_forecast"
+      },
+      {
+        "valid_from": "2026-11-10T10:30:00+00:00",
+        "valid_until": "2026-11-10T11:30:00+00:00",
+        "value": 0,
+        "unit": "mm",
+        "kind": "model_weather_forecast"
+      }
+    ],
+    "provenance": "https://api.open-meteo.com/v1/forecast?latitude=19.1176&longitude=72.906&hourly=precipitation&start_hour=2026-11-08T17%3A00&end_hour=2026-11-10T17%3A00&timezone=Asia%2FKolkata&timeformat=unixtime&precipitation_unit=mm",
+    "attribution": "Weather data by Open-Meteo.com (CC BY 4.0). AquaSight sums hourly precipitation.",
+    "limitations": [
+      "Model-based weather data (Open-Meteo). Not an official IMD observation.",
+      "Rainfall information only. For warnings, follow official IMD / BMC / NDMA channels.",
+      "Point model value, not a station reading. Past values are model estimates. Model generation time is not supplied."
+    ],
+    "status": "current",
+    "age_seconds": 275,
+    "fetch_at": "2026-11-09T12:13:28.048645+00:00",
+    "last_success_at": "2026-11-09T12:13:28.935949+00:00",
+    "max_age_seconds": 5400
+  },
+  "direct_url": "https://api.open-meteo.com/v1/forecast?latitude=19.1176&longitude=72.906&hourly=precipitation&start_hour=2026-11-08T17%3A00&end_hour=2026-11-10T17%3A00&timezone=Asia%2FKolkata&timeformat=unixtime&precipitation_unit=mm",
+  "direct": {
+    "latitude": 19.156414,
+    "longitude": 72.9249,
+    "generationtime_ms": 0.024557113647460938,
+    "utc_offset_seconds": 19800,
+    "timezone": "Asia/Kolkata",
+    "timezone_abbreviation": "GMT+5:30",
+    "elevation": 43,
+    "hourly_units": {
+      "time": "unixtime",
+      "precipitation": "mm"
+    },
+    "hourly": {
+      "time": [
+        1794137400,
+        1794141000,
+        1794144600,
+        1794148200,
+        1794151800,
+        1794155400,
+        1794159000,
+        1794162600,
+        1794166200,
+        1794169800,
+        1794173400,
+        1794177000,
+        1794180600,
+        1794184200,
+        1794187800,
+        1794191400,
+        1794195000,
+        1794198600,
+        1794202200,
+        1794205800,
+        1794209400,
+        1794213000,
+        1794216600,
+        1794220200,
+        1794223800,
+        1794227400,
+        1794231000,
+        1794234600,
+        1794238200,
+        1794241800,
+        1794245400,
+        1794249000,
+        1794252600,
+        1794256200,
+        1794259800,
+        1794263400,
+        1794267000,
+        1794270600,
+        1794274200,
+        1794277800,
+        1794281400,
+        1794285000,
+        1794288600,
+        1794292200,
+        1794295800,
+        1794299400,
+        1794303000,
+        1794306600,
+        1794310200
+      ],
+      "precipitation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "independent_totals": {
+    "last_3h": 0,
+    "last_24h": 0,
+    "next_6h": 0,
+    "next_24h": 0
+  },
+  "match": true
+}

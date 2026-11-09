@@ -1,0 +1,31 @@
+{
+  "checked_at": "2026-11-09T12:13:31.996Z",
+  "results": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1080
+      },
+      "live_card": true,
+      "grouped_places": true,
+      "languages": true,
+      "offline_hides_values": true,
+      "page_errors": []
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "live_card": true,
+      "grouped_places": true,
+      "languages": true,
+      "offline_hides_values": true,
+      "page_errors": []
+    },
+    {
+      "weather_request_pending": true,
+      "research_and_signed_sandbox_initialized": true
+    }
+  ]
+}
