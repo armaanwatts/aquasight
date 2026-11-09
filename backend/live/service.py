@@ -20,10 +20,12 @@ class LiveService:
         self.cache = {a.key: {'records': [], 'last_success_at': None, 'fetch_at': None,
                               'error': None, 'partial': False, 'next_poll': None} for a in adapters}
 
-    def snapshot(self, place=None):
+    def snapshot(self, place=None, refresh=True):
         with self.lock:
             now = self.clock()
             for adapter in self.adapters:
+                if not refresh:
+                    continue
                 entry = self.cache[adapter.key]
                 if place and getattr(adapter, 'place_id', place) != place:
                     continue
@@ -49,8 +51,8 @@ class LiveService:
                     log.warning(json.dumps({'event': 'live_fetch', 'provider': adapter.provider, 'product': adapter.product, 'outcome': code}))
             return self.clock(), deepcopy(self.cache)
 
-    def project(self, place=None):
-        now, cache = self.snapshot(place)
+    def project(self, place=None, refresh=True):
+        now, cache = self.snapshot(place, refresh=refresh)
         feeds, observations, warnings, weather = [], [], [], None
         for adapter in self.adapters:
             if place and getattr(adapter, 'place_id', place) != place:

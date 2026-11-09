@@ -3,6 +3,7 @@ Runs historical model read-only and isolated synthetic emergency operations.
 There are NO real government accounts, public warning sends, or live flood forecasts.
 """
 import json, logging, os, hmac
+import tempfile
 from urllib.parse import urlparse
 from pathlib import Path
 from fastapi import FastAPI, HTTPException, Request
@@ -11,15 +12,19 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 from . import store, sessions
 from .research import ResearchBaseline
+from . import hosting, hosted_demo
 
 ROOT=Path(__file__).resolve().parents[1]
 WEB=ROOT/'web'
-app=FastAPI(title='AquaSight 2.0 — Research & Simulation Prototype',version='0.3.0',docs_url='/api/docs')
+app=FastAPI(title='AquaSight 2.0 — Research & Simulation Prototype',version='0.4.0',
+            docs_url=None if hosting.serverless() else '/api/docs',
+            redoc_url=None, openapi_url=None if hosting.serverless() else '/openapi.json')
+hosting.signing_key()  # Hosted instances fail closed without a stable environment secret.
 
 try:
  research=ResearchBaseline(); model_error=None
 except Exception as exc:
- research=None;model_error=str(exc)
+ research=None;model_error='Historical research is temporarily unavailable'
  logging.exception('Historical model unavailable')
 
 class Report(BaseModel):
@@ -48,6 +53,8 @@ async def sandbox_boundary(request: Request, call_next):
  session = previous or sessions.create()
  request.state.demo = session
  token = store.current_sandbox.set(session['sid'])
+ scratch = tempfile.TemporaryDirectory(prefix='aquasight-demo-') if hosting.serverless() else None
+ database_token = store.request_database.set(Path(scratch.name) / 'demo.sqlite3') if scratch else None
  try:
   if request.method in ('POST', 'PUT', 'PATCH', 'DELETE'):
    origin = request.headers.get('origin')
@@ -57,15 +64,31 @@ async def sandbox_boundary(request: Request, call_next):
    if not hmac.compare_digest(supplied, session['csrf']):
     return JSONResponse({'detail': 'Invalid demo session CSRF token'}, status_code=403)
   store.bootstrap()
+  if scratch and previous:
+   try:
+    hosted_demo.restore(request.cookies.get(hosted_demo.COOKIE, ''), session)
+   except hosted_demo.DemoStateError as exc:
+    return JSONResponse({'detail': str(exc)}, status_code=409)
   response = await call_next(request)
   selected = getattr(request.state, 'next_demo', session)
+  if scratch and response.status_code < 400 and (previous is None or request.method != 'GET'):
+   try:
+    state_cookie = hosted_demo.encode(selected)
+   except hosted_demo.DemoStateError as exc:
+    return JSONResponse({'detail': str(exc)}, status_code=413)
+   response.set_cookie(hosted_demo.COOKIE, state_cookie, httponly=True,
+                       secure=True, samesite='strict', max_age=sessions.TTL, path='/api/v1/demo')
   if previous is None or selected is not session:
    response.set_cookie(sessions.COOKIE, sessions.sign(selected), httponly=True,
-                       secure=request.url.scheme == 'https', samesite='strict',
+                       secure=hosting.serverless() or request.url.scheme == 'https', samesite='strict',
                        max_age=sessions.TTL, path='/')
   response.headers['Cache-Control'] = 'no-store'
   return response
  finally:
+  if database_token is not None:
+   store.request_database.reset(database_token)
+  if scratch:
+   scratch.cleanup()
   store.current_sandbox.reset(token)
 
 def role_check(request: Request, allowed):
@@ -78,6 +101,7 @@ def role_check(request: Request, allowed):
 def demo_session(request: Request):
  s = request.state.demo
  return {'role': s['role'], 'csrf': s['csrf'], 'environment': 'private synthetic sandbox',
+         'storage': 'signed browser cookie; 12-hour fictional exercise, not durable; concurrent tabs use last-write-wins' if hosting.serverless() else 'local demo SQLite',
          'note': 'Role switching is a demo-only impersonation feature, not real identity verification.'}
 
 @app.post('/api/v1/demo/session/role')
@@ -100,8 +124,12 @@ def call(fn,*args):
 @app.get('/health')
 def health(): return {'ok':True,'research_model_loaded':research is not None,'sandbox':'SIMULATED','external_notifications_enabled':False}
 
+@app.get('/health/ready')
+def readiness():
+ return JSONResponse({'ready': research is not None, 'emergency_use_approved': False}, status_code=200 if research else 503)
+
 @app.get('/api/v1/status')
-def status():return {'mode':'DEMO / RESEARCH ONLY','environment':'isolated local synthetic sandbox','model_loaded':research is not None,'model_error':model_error,'unsupported':['Validated 1–72 hour forecasts','Real-time flood service','Official dispatch','Actual SMS/WhatsApp alerts','Neighborhood-level probabilities'],'data_sources':['Bundled historical IMD rainfall','Bundled IMD historical event labels','BMC ward boundaries'],'disclaimer':'Not an official warning system. This platform is for hackathon research and simulated operations.'}
+def status():return {'mode':'DEMO / RESEARCH ONLY','environment':'hosted fictional demonstration' if hosting.serverless() else 'isolated local synthetic sandbox','model_loaded':research is not None,'model_error':model_error,'unsupported':['Validated 1–72 hour forecasts','Real-time flood service','Official dispatch','Actual SMS/WhatsApp alerts','Neighborhood-level probabilities'],'data_sources':['Open-Meteo model-based weather (not an official IMD observation)','Bundled historical IMD rainfall','Bundled IMD historical event labels','BMC ward boundaries'],'disclaimer':'Not an official warning system. This platform is for hackathon research and simulated operations.'}
 
 @app.get('/api/v1/research/assessment')
 def assessment(date:str='2022-07-15'):
@@ -203,4 +231,9 @@ def icon():return FileResponse(WEB/'favicon.svg',media_type='image/svg+xml')
 @app.get('/{full_path:path}')
 def frontend(full_path:str):
  if full_path.startswith('api/'):raise HTTPException(404,'API endpoint not found')
+ if full_path not in ('', 'citizen', 'research', 'demo', 'command', 'field', 'about'):
+  raise HTTPException(404,'Page not found')
  return FileResponse(WEB/'index.html')
+
+from .security import SecurityBoundary
+app.add_middleware(SecurityBoundary)

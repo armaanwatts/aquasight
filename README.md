@@ -105,3 +105,10 @@ The [86-second narrated jury video](docs/evidence/video/AquaSight-jury-with-voic
 The clean video preserves narration and captions without the extra provider overlay. Narration remains AI-generated; [ElevenLabs setup and provenance](docs/ELEVENLABS_SETUP.md) records its source. Account keys are not included.
 
 The original `AquaSight-2-Stage2-QA-v0.3.zip` is retained as the earlier archive. The source files in this repository contain the updated working project.
+
+
+## Vercel-hosted demonstration
+
+The app now includes a Vercel FastAPI entrypoint and deployment configuration, pinned runtime dependencies, security headers/body limits, health checks, serverless-compatible fictional demo sessions, and `/about` with the presentation's team identity and honest roadmap. The historical chart follows the selected year. Narration dependencies are optional: install `requirements-media.txt` only for media work.
+
+See [Vercel setup and limitations](docs/VERCEL_DEPLOYMENT.md) and [hosting verification](docs/HOSTING_QA.md). A hosted fictional exercise uses a signed, readable browser cookie for up to 12 hours; enter fictional information only. It is not a durable operational database. Local SQLite behavior remains available. Provider caches/CDN do not guarantee global quotas at arbitrary scale. Emergency deployment remains **NO-GO**.

@@ -83,3 +83,7 @@ Evidence limits: model retrieval time is not model-generation time; all captured
 ## Final technical demo gate
 
 See [FINAL_RELEASE_DECISION.md](FINAL_RELEASE_DECISION.md): **GO for controlled technical demonstration only.** Full Stage 2 human acceptance and emergency deployment are not approved. A final live check exposed cached relative-hour windows; explicit request boundaries corrected the issue without using missing data. Exact frontend freshness cutoffs and independent research/sandbox startup were also repaired. Final regression count is **48 passed, 2 skipped**; the corrected all-place live integration and desktop/mobile/offline/stalled-provider browser checks passed. Source ZIP assembly excludes credentials/runtime state and is checked after extraction. The existing human-test gate remains pending.
+
+## Vercel hosting extension
+
+See [HOSTING_QA.md](HOSTING_QA.md) for the current 60-test hosting regression result, real HTTPS browser evidence, explicit all-place Open-Meteo check, dependency audit and temporary Vercel deployment status. Remote acceptance is blocked by a Vercel platform 403; permanent deployment requires account login/claim. This does not override the earlier research or emergency-deployment decisions.

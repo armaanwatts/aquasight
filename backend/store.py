@@ -6,8 +6,11 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 SANDBOX_ROOT = Path(os.environ.get('AQUASIGHT_SANDBOX_DIR', str(ROOT/'runtime'/'sandboxes')))
 current_sandbox = ContextVar('aquasight_demo_sandbox', default=None)
+request_database = ContextVar('aquasight_request_database', default=None)
 
 def db_path():
+ if request_database.get() is not None:
+  return request_database.get()
  sid = current_sandbox.get()
  if sid is None:
   raise RuntimeError('Sandbox context missing: rejecting database access')

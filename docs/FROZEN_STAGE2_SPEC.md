@@ -42,3 +42,7 @@ Acceptance includes fixed-fixture normalization, time/unit rejection, coverage l
 ## Authorized model-weather demonstration extension — 9 November 2026
 
 The follow-up request authorizes default-enabled Open-Meteo point-model weather alongside the unchanged IMD / BMC access gates. It supersedes the earlier official-only live-source restriction for this separately labeled weather product only. Ten configured places, multilingual rainfall cards, cache/failure controls, genuine network evidence, screenshots and a silent captioned video are included. Official warnings remain link-only where authorization/discovery is not verified. No mock or archived values enter runtime live results. Existing historical evidence, three-area fictional sandbox, role/session/CSRF boundaries and NO-GO emergency deployment remain unchanged. See LIVE_INFORMATION.md and LIVE_PROOF.md for the reviewed contract and evidence limits.
+
+## Hosting extension (v0.4)
+
+The Vercel deployment extension does not alter frozen historical evidence or approve operational use. See `VERCEL_DEPLOYMENT.md`: hosted fictional state uses bounded signed browser cookies, local state remains SQLite, and `/about` distinguishes implemented capabilities from proposal items. Historical charts now follow the selected assessment year. Emergency-use and independent acceptance gates remain unchanged.
