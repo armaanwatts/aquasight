@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+runtime/*.sqlite3
+runtime/*.sqlite3-*
+.DS_Store
+runtime/sandboxes/
+runtime/.sandbox_signing_key
+.env.*
+!.env.example
+runtime/live-*.json
+node_modules/
+assets/voiceover.*
+dist/
+assets/elevenlabs/
+
+# Local tools and intermediate recordings
+.pytest_cache/
+.vscode/
+*.webm

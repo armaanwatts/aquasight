@@ -1,0 +1,80 @@
+{
+  "generated_from": "/home/claude/datameet",
+  "accepted": [
+    {
+      "file": "data/real/imd_daily_rainfall.csv",
+      "source_path": "earlywarningflood/data/historical/mumbai_daily_rainfall_imd.csv",
+      "description": "IMD 0.25-degree gridded daily rainfall (4 cells around Mumbai + mean), 1969-2023, via DataMeet 'earlywarningflood' repo",
+      "origin": "real_observed",
+      "caveats": "IMD gridded product; redistribution terms NOT verified by us. 24h totals ending 08:30 IST. Whole years missing (1970,1972,1976,1977,1982,1987).",
+      "sha256": "b184d109c7731413b990f61fa1891ea3dc3fe3b989a9aa2f1d06d1d6ea8730aa",
+      "bytes": 652112
+    },
+    {
+      "file": "data/real/imd_flood_events_mumbai.csv",
+      "source_path": "earlywarningflood/data/historical/mumbai_flood_events.csv",
+      "description": "IMD Unified Event Inventory (UEI-IMD-FL-*) flood events listing Mumbai / Mumbai Suburban, 182 rows, via DataMeet repo",
+      "origin": "real_derived",
+      "caveats": "City/district level, day resolution, no ward, no depth/duration of waterlogging. Reporting completeness before ~1990 unknown.",
+      "sha256": "37f7879018e1784fbb89ad0f597dc4a9bcb2de2fec768851aa0a0e6e359cdfa4",
+      "bytes": 57856
+    },
+    {
+      "file": "data/real/era5_hourly_monsoon_2020_2024.csv",
+      "source_path": "floodguard-x/data/raw/mumbai_rainfall_hourly_monsoon_2020_2024.csv",
+      "description": "ERA5 reanalysis hourly precipitation at Mumbai via Open-Meteo archive, Jun-Sep 2020-2024 (file copied from a third-party repo)",
+      "origin": "real_derived",
+      "caveats": "Reanalysis, not gauge. ~25 km grid; underestimates extreme point rainfall. Open-Meteo data CC BY 4.0, ERA5 Copernicus licence.",
+      "sha256": "3fa15323a208d9d9e6cdfa053c079ebe3df6151abe1efec81a078adc2b3394aa",
+      "bytes": 511818
+    },
+    {
+      "file": "data/real/era5_daily_2010_2024.csv",
+      "source_path": "floodguard-x/data/raw/mumbai_rainfall_daily_2010_2024.csv",
+      "description": "ERA5 daily precipitation at Mumbai via Open-Meteo, 2010-2024 (third-party repo copy)",
+      "origin": "real_derived",
+      "caveats": "Same caveats as hourly ERA5.",
+      "sha256": "3e3d61324503bb0070cfc87703805863b9419344387d21d7e554a4ecf91a5a9e",
+      "bytes": 387073
+    },
+    {
+      "file": "data/real/bmc_wards.geojson",
+      "source_path": "municipal_spatial_data/Mumbai/BMC_Wards.geojson",
+      "description": "BMC administrative ward polygons (24 wards) from DataMeet municipal_spatial_data",
+      "origin": "real_observed",
+      "caveats": "Licence CC BY-SA 2.5 India (share-alike; attribute DataMeet). Boundaries may pre-date latest BMC revisions.",
+      "sha256": "f8472efd6bfd6c845a9d8c540c675ea41c173c03de61e8475353cd0dc8242f10",
+      "bytes": 994699
+    }
+  ],
+  "rejected": [
+    {
+      "path": "floodguard-x/data/raw/mcgm_historical_waterlogging_incidents.csv",
+      "reason": "Generated with numpy random in the repo's own scripts; labelled MCGM but fabricated."
+    },
+    {
+      "path": "floodguard-x/data/raw/mcgm_chronic_waterlogging_hotspots.csv",
+      "reason": "Hand-entered / unverifiable provenance."
+    },
+    {
+      "path": "floodguard-x/data/raw/copernicus_dem_mumbai_hotspots.csv",
+      "reason": "Derived from the unverified hotspot list."
+    },
+    {
+      "path": "mumbai-rainfall-flood-early-warning/*",
+      "reason": "Contains a synthetic demo CSV; not used."
+    },
+    {
+      "path": "FloodGuard/*",
+      "reason": "Unverified provenance; not used."
+    }
+  ],
+  "derived": {
+    "imd_flood_events_mumbai_strict.csv": {
+      "rule": "rows with <=3 districts listed",
+      "rows": 148,
+      "unique_start_dates": 143,
+      "sha256": "15649b4adbf17f5c24a39c0d7b7f35878354320962baefcd7ec6d3a61a37b720"
+    }
+  }
+}

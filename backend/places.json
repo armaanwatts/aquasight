@@ -1,0 +1,12 @@
+[
+ {"id":"Powai","names":{"en":"Powai","hi":"पवई","mr":"पवई"},"lat":19.1176,"lon":72.9060,"group":"Mumbai"},
+ {"id":"Kurla","names":{"en":"Kurla","hi":"कुर्ला","mr":"कुर्ला"},"lat":19.0726,"lon":72.8845,"group":"Mumbai"},
+ {"id":"Andheri","names":{"en":"Andheri","hi":"अंधेरी","mr":"अंधेरी"},"lat":19.1136,"lon":72.8697,"group":"Mumbai"},
+ {"id":"Bandra","names":{"en":"Bandra","hi":"बांद्रा","mr":"वांद्रे"},"lat":19.0596,"lon":72.8295,"group":"Mumbai"},
+ {"id":"Dadar","names":{"en":"Dadar","hi":"दादर","mr":"दादर"},"lat":19.0178,"lon":72.8478,"group":"Mumbai"},
+ {"id":"Colaba","names":{"en":"Colaba","hi":"कोलाबा","mr":"कुलाबा"},"lat":18.9067,"lon":72.8147,"group":"Mumbai"},
+ {"id":"Borivali","names":{"en":"Borivali","hi":"बोरिवली","mr":"बोरिवली"},"lat":19.2307,"lon":72.8567,"group":"Mumbai"},
+ {"id":"Ghatkopar","names":{"en":"Ghatkopar","hi":"घाटकोपर","mr":"घाटकोपर"},"lat":19.0860,"lon":72.9081,"group":"Mumbai"},
+ {"id":"Thane","names":{"en":"Thane","hi":"ठाणे","mr":"ठाणे"},"lat":19.2183,"lon":72.9781,"group":"MMR"},
+ {"id":"Navi Mumbai (Vashi)","names":{"en":"Navi Mumbai (Vashi)","hi":"नवी मुंबई (वाशी)","mr":"नवी मुंबई (वाशी)"},"lat":19.0771,"lon":72.9986,"group":"MMR"}
+]

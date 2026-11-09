@@ -1,0 +1,72 @@
+{
+  "duration_seconds": 86.0,
+  "video": "1920x1080 H.264 yuv420p",
+  "audio": "AAC",
+  "integrated_loudness_lufs": "-16.36",
+  "true_peak_db": "-1.22",
+  "voice_type": "AI-generated",
+  "provider": "ElevenLabs",
+  "alignment": {
+    "voice": "AI-generated Indian-English delivery",
+    "chapters": [
+      {
+        "chapter": "intro",
+        "source_start": 0,
+        "source_end": 9.04,
+        "target_duration": 10,
+        "tempo_ratio": 0.92,
+        "pause_compaction": false
+      },
+      {
+        "chapter": "citizen",
+        "source_start": 10.6,
+        "source_end": 27.080000000000002,
+        "target_duration": 16,
+        "tempo_ratio": 1.0300000000000002,
+        "pause_compaction": false
+      },
+      {
+        "chapter": "languages_and_warnings",
+        "source_start": 27.080000000000002,
+        "source_end": 35.339999999999996,
+        "target_duration": 11,
+        "tempo_ratio": 0.92,
+        "pause_compaction": false
+      },
+      {
+        "chapter": "research",
+        "source_start": 35.339999999999996,
+        "source_end": 48.14,
+        "target_duration": 15,
+        "tempo_ratio": 0.92,
+        "pause_compaction": false
+      },
+      {
+        "chapter": "sandbox",
+        "source_start": 48.14,
+        "source_end": 66.25999999999999,
+        "target_duration": 22,
+        "tempo_ratio": 0.92,
+        "pause_compaction": false
+      },
+      {
+        "chapter": "architecture",
+        "source_start": 0,
+        "source_end": 6.88,
+        "target_duration": 7,
+        "tempo_ratio": 0.9828571428571429,
+        "pause_compaction": false
+      },
+      {
+        "chapter": "closing",
+        "source_start": 11.86,
+        "source_end": 16.72,
+        "target_duration": 5,
+        "tempo_ratio": 0.9719999999999999,
+        "pause_compaction": false
+      }
+    ],
+    "duration": 86.0
+  },
+  "wording_checks": "Automated transcripts recognized Team Yorkers, Mumbai, Powai, Bandra, Thane, PCCOE, IMD, BMC and NDMA. This is not an independent human listening review."
+}

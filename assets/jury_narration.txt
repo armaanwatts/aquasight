@@ -1,0 +1,13 @@
+Meet Aqua Sight, built by Team Yorkers for the P. C. C. O. E. International Grand Challenge, twenty twenty-six. Clear flood information, built for Mumbai.
+
+Choose Powai, Bandra or Thane to see past rainfall estimates and upcoming weather forecasts. Every value shows its source, valid period and update time. Open Meteo provides model-based weather data, not official I. M. D. observations.
+
+Switch between English, Hindi and Marathi. For official warnings, follow I. M. D., B. M. C. and N. D. M. A. channels.
+
+Explore Historical Flood A. I. with past monsoon dates, archived rainfall charts and the Mumbai ward map. This city-wide research stays separate from current weather and is not a neighborhood flood forecast.
+
+Then try the fictional response simulation. A citizen reports waterlogging. An officer verifies the report, a dispatcher assigns a demonstration team, and the field team records progress through to resolution. An audit trail tracks every transition, and the scenario can be reset for the next demo.
+
+Built with Fast A. P. I., JavaScript and SQLite, AquaSight keeps information separate and actions traceable.
+
+AquaSight. Clear flood information. Coordinated response. Built for Mumbai.
