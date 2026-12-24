@@ -12,6 +12,7 @@ from pathlib import Path
 import secrets
 import time
 import uuid
+from .hosting import signing_key
 
 ROOT = Path(__file__).resolve().parents[1]
 SECRET_FILE = ROOT / 'runtime' / '.sandbox_signing_key'
@@ -21,6 +22,9 @@ ROLES = {'citizen', 'verification', 'dispatcher', 'field', 'admin', 'observer'}
 
 
 def secret():
+    configured = signing_key()
+    if configured:
+        return configured
     SECRET_FILE.parent.mkdir(parents=True, exist_ok=True)
     if not SECRET_FILE.exists():
         try:
@@ -46,6 +50,8 @@ def sign(value):
 
 def verify(token):
     try:
+        if not isinstance(token, str) or len(token) > 2048:
+            return None
         encoded, signature = token.split('.', 1)
         expected = hmac.new(secret(), encoded.encode(), hashlib.sha256).hexdigest()
         if not hmac.compare_digest(signature, expected):

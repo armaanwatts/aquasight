@@ -87,6 +87,16 @@ render("state.publicInfo.weather.status='current';state.publicInfo.weather.max_a
 assert(!render('rainfallCard(state.publicInfo)').includes('rain-total'),'A value one second beyond freshness must be hidden');
 render("state.publicInfo.weather.fetched_at=new Date(Date.now()+600000).toISOString()");
 assert(!render('rainfallCard(state.publicInfo)').includes('rain-total'),'Unexpected future fetch times must not appear current');
+// Presentation identity and roadmap are visible without proposing unvalidated features as live.
+const aboutHtml=render('about()');
+for(const name of ['Prabhat Potdar','Arman','Shantanu','Nisarg','Shipa Gite','University of York, Mumbai Campus'])assert(aboutHtml.includes(name));
+assert(aboutHtml.includes('Emergency deployment: NO-GO'));
+assert(aboutHtml.includes('signed, readable browser cookie'));
+render('state.series={year:2021,days:[]}');
+assert(render('rainChart()').includes('2021 Mumbai Monsoon Rainfall'));
+assert(!render('rainChart()').includes('2022 Mumbai Monsoon Rainfall'));
+assert(src.includes("'/api/v1/research/series?year='+encodeURIComponent(date.slice(0,4))"));
+console.log('Presentation team, honest roadmap, hosted storage disclosure and selected-year chart passed.');
 // A stalled weather provider must not block research or the signed demo session.
 render(`globalThis.started=[];
  render=()=>{};

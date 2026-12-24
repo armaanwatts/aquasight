@@ -92,3 +92,6 @@
 .rain-notice,.rain-unavailable{padding:12px;border-left:3px solid #6e8295;background:#edf2f7}.hourly-scroll{max-height:260px;overflow:auto}.hourly-scroll td{font-size:12px;padding:8px}.rainfall-card a{color:#245c88;text-decoration:underline}.official-links{flex-wrap:wrap}
 @media(max-width:480px){.rainfall-card{padding:16px}.rain-heading h2{font-size:18px}.rain-totals{grid-template-columns:1fr}.rain-total strong{font-size:25px}}
 .audit-trail{margin-top:24px;padding-top:16px;border-top:1px solid #d7e0e8}.audit-trail h3{font-size:16px;margin-bottom:12px}.audit-entry{border-left:2px solid #9bb0c3;padding:8px 12px;margin:8px 0;font-size:12px}.audit-entry p{margin:6px 0;color:#536a7d}
+
+/* Project identity and honest roadmap from the jury presentation. */
+.about-hero{margin-bottom:22px;border-top:4px solid #168082}.about-hero h2{font-size:30px;margin:18px 0}.about-hero p,.about-grid p,.about-grid li{line-height:1.75}.about-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-bottom:22px}.about-grid h2{margin-bottom:18px}.about-grid ul{padding-left:20px}.demo-storage{font-size:12px;opacity:.85}a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #387ec1;outline-offset:3px}@media(max-width:700px){.about-grid{grid-template-columns:1fr}.about-hero h2{font-size:24px}}

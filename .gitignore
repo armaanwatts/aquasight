@@ -14,8 +14,7 @@ node_modules/
 assets/voiceover.*
 dist/
 assets/elevenlabs/
-
-# Local tools and intermediate recordings
+.vercel/
 .pytest_cache/
-.vscode/
 *.webm
+runtime/

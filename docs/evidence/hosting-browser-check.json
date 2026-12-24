@@ -1,0 +1,28 @@
+{
+  "checked_at": "2026-11-09T17:29:24.406Z",
+  "base": "https://aquasight-dusky.vercel.app",
+  "results": [
+    {
+      "viewport": "desktop",
+      "about": true,
+      "selected_year_chart": true,
+      "lifecycle": {
+        "status": "resolved",
+        "history": 6,
+        "reset_incidents": 3,
+        "storage": "signed browser cookie; 12-hour fictional exercise, not durable; concurrent tabs use last-write-wins"
+      },
+      "weather": {
+        "status": "current",
+        "reason": null
+      },
+      "offline_hides_values": true,
+      "page_errors": []
+    },
+    {
+      "viewport": "390x844",
+      "about": true,
+      "no_horizontal_overflow": true
+    }
+  ]
+}

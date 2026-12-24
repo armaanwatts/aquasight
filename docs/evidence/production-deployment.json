@@ -1,0 +1,18 @@
+{
+  "checked_at": "2026-11-09T17:30:34.831355+00:00",
+  "url": "https://aquasight-dusky.vercel.app",
+  "project": "ppotdars-projects/aquasight",
+  "deployment_id": "dpl_8nT6T6WMGNEFSXU6RJrjkDzDU6wt",
+  "ready_state": "READY",
+  "public_without_bypass": true,
+  "public_http_checks": {
+    "/health/ready": 200,
+    "/citizen": 200,
+    "/assets/app.js": 200,
+    "/api/v1/public/neighborhoods/Powai": 200
+  },
+  "current_weather_locations": 10,
+  "browser_acceptance": "passed",
+  "automatic_git_deployments": false,
+  "emergency_use_approved": false
+}

@@ -6,7 +6,7 @@ from pathlib import Path
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-FILES = ['README.md', 'requirements.txt', 'requirements-media.txt', 'assets/jury_narration.txt', 'run.py', 'start_mac.sh', 'Open AquaSight.command', '.env.example', '.gitignore']
+FILES = ['README.md', 'requirements.txt', 'requirements-media.txt', 'requirements-dev.txt', 'app.py', 'vercel.json', '.vercelignore', '.python-version', '.github/workflows/qa.yml', 'assets/jury_narration.txt', 'run.py', 'start_mac.sh', 'Open AquaSight.command', '.env.example', '.gitignore']
 DIRECTORIES = ['backend', 'web', 'tests', 'scripts', 'docs', 'legacy']
 EXCLUDED = {'node_modules', '__pycache__', '.pytest_cache', '.venv', '.git', '.agents', '.codex'}
 

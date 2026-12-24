@@ -1,3 +1,4 @@
 -r requirements.txt
+elevenlabs>=2.77,<3
 # Optional text-label rendering for the standalone narrated video.
 Pillow>=10,<13
